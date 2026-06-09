@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">EduFlowJava</string>
+    <string name="explorer_the_nworld_with_us">Explorer the\nWorld with us</string>
+    <string name="get_started">Get Started</string>
+    <string name="lorem_ipsum_dolor_sit_amet_nconsectetur_adipiscing_elit_sed_do_eiusmod_tempor">Lorem ipsum dolor sit amet, \nconsectetur adipiscing elit, sed do eiusmod tempor.</string>
+    <string name="a_escola_que_flui_ncom_voc">A Escola que flui \ncom você.</string>
+    <string name="ol_professor">Olá, Professor</string>
+</resources>

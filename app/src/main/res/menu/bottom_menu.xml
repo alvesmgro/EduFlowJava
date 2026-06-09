@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/bottom_btn1"
+        android:title="."/>
+
+    <item
+        android:id="@+id/nav_explore"
+        android:icon="@drawable/bottom_btn2"
+        android:title="."/>
+
+    <item
+        android:id="@+id/nav_saved"
+        android:icon="@drawable/bottom_btn3"
+        android:title="."/>
+
+    <item
+        android:id="@+id/nav_msg"
+        android:icon="@drawable/balao_mensagembg"
+        android:title="."/>
+
+
+    <item
+        android:id="@+id/nav_profile"
+        android:icon="@drawable/bottom_btn4"
+        android:title="."/>
+
+
+
+
+
+</menu>
